@@ -37,5 +37,9 @@ Watermark, Digital Signature, AI Chat with PDF
 - No strict limits
 - 🔗 https://pdf24.org
 
+### 6. Compress PDF to 200KB
+- Compress a PDF in the browser toward a 200,000-byte upload limit, then check the actual size and readability.
+- [Open the compressor](https://getcompresspdfto200kb.com/compress-pdf-to-200kb/)
+
 ## Contributing
 Feel free to submit a PR to add more tools!
